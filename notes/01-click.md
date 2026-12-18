@@ -54,9 +54,9 @@ I enjoyed this sections, I see alot of this in my work. I would hope to be able 
 
 **Findings from the leads table**
 1. Both test leads saved `utm_source`, `utm_medium`, `utm_campaign` and the full landing page. The site carries UTMs from the first page to the saved lead.
-2. **Service values don't match the campaign service lines.** Lead 47 came from `ac-install` but the form says `both`; lead 48 came from `maintenance-plan-renewal` but the form says `electrical`. The form only offers hvac / electrical / both / emergency / heating, so form service can't be joined to the six service lines. (Stage 4 question.)
+2. **Service values don't match the campaign service lines.** Lead 47 came from `ac-install` but the form says `both`; lead 48 came from `maintenance-plan-renewal` but the form says `electrical`. The form only offers hvac / electrical / both / emergency / heating, so form service can't be joined to the six service lines. **Fixed Dec 18:** the form now uses the six service-line slugs plus `other`. Older leads keep the old values (Stage 4 mapping).
 3. **Older leads use the old convention** (`cpc`, underscores like `hvac_atl_tuneup`, `atl_ac_repair`). Real accounts look like this too: Stage 4 cleanup will have to map old values to the new ones.
-4. **My test leads have `is_test = false`.** The measurement plan excludes `is_test` leads from reports, so these tests would count as real leads. Need a way to flag tests.
+4. **My test leads have `is_test = false`.** The measurement plan excludes `is_test` leads from reports, so these tests would count as real leads. **Fixed Dec 18:** landing with `?test=1` saves leads with `is_test = true` and adds `test_lead: true` to `generate_lead`.
 
 **Part B: GA4 channels** — check Traffic acquisition on Dec 19 (Session source / medium + Session default channel group).
 

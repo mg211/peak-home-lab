@@ -15,6 +15,7 @@ UTM values are stored raw in GA4 and in the site's leads table and used in SQL l
 - **utm_source = where** the click came from (platform or sender).
 - **utm_medium = what kind** of traffic it is. GA4 uses this to assign the channel.
 - **utm_campaign** follows the naming rules below.
+- **Testing a link? Add `&test=1`.** The site saves those leads with `is_test = true`, so they stay out of reports.
 - **The campaign name in Google Ads and Meta must exactly match `utm_campaign`.** That's how spend joins to leads for CPL and cost per booked job.
 
 ## Sources and mediums

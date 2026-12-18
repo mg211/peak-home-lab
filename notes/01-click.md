@@ -19,8 +19,9 @@ Rough notes, logged session by session. Session 5 turns them into the stage writ
 **Evidence to save:** before/after Realtime screenshots → `evidence/stage-1/`
 
 **What clicked:** 
+   - User sources and setting up key events in GA4
 **What confused me:** 
-
+   - How this effects larger strategy and what syntax or set up errors may be plaguing businesses. 
 ## Session 2 — UTM convention (Dec 11–18, 2026)
 
 Wrote [`conventions/utm-convention.md`](../conventions/utm-convention.md) and [`reference/service-lines.md`](../reference/service-lines.md).
@@ -35,6 +36,7 @@ Wrote [`conventions/utm-convention.md`](../conventions/utm-convention.md) and [`
 7. UTMs only decide the *channel*. What the visitor did (form, call) comes from events.
 
 **What clicked:** 
+I enjoyed this sections, I see alot of this in my work. I would hope to be able to either bring this to a in-house or continue to learn more about strategies that agencies use to be successful. 
 **What confused me:** 
 
 ## Session 3 — Clean traffic (Dec 18, 2026)

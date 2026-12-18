@@ -61,7 +61,7 @@ I enjoyed this sections, I see alot of this in my work. I would hope to be able 
 **Part B: GA4 channels** — check Traffic acquisition on Dec 19 (Session source / medium + Session default channel group).
 
 ## Rapid Response cleanup list
-- [ ] GA4 data stream still named "Rapid Response" (Admin → Data streams)
-- [ ] Live URL `rapid-response-site.replit.app` (Replit deployment rename; then update README + `reference/module-2-gtm-ga4.md`)
-- [ ] `exports/rapid-response-portfolio-blog.docx`
+- [x] GA4 data stream renamed to Peak Home Services
+- [x] Live URL kept as `rapid-response-site.replit.app`; set at first publish. Visitors see the Peak Home Services brand; renaming would break every existing link.
+- [x] `exports/rapid-response-portfolio-blog.docx` removed from the site repo (archived in `reference/archive/`)
 - [x] GA4 account/property renamed to Peak Home Lab

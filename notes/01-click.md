@@ -21,6 +21,22 @@ Rough notes, logged session by session. Session 5 turns them into the stage writ
 **What clicked:** 
 **What confused me:** 
 
+## Session 2 — UTM convention (Dec 11–18, 2026)
+
+Wrote [`conventions/utm-convention.md`](../conventions/utm-convention.md) and [`reference/service-lines.md`](../reference/service-lines.md).
+
+**Lessons**
+1. Source = *where* the click came from, medium = *what kind* of traffic. Mixing them (`google-ppc`) is the most common UTM mistake.
+2. `social` as a medium makes paid ads count as Organic Social. Paid needs `cpc`/`ppc`/`paid-*`.
+3. Campaign names must match the ad platforms exactly, or spend can't be joined to leads for CPL.
+4. Service lines follow the owner's revenue buckets; priority lives in a lookup table, not the name.
+5. Always-on campaigns get no date (renaming breaks history); dated names are for flights.
+6. Meta's `{{site_source_name}}` fills `fb`/`ig`, so the convention uses those values.
+7. UTMs only decide the *channel*. What the visitor did (form, call) comes from events.
+
+**What clicked:** 
+**What confused me:** 
+
 ## Rapid Response cleanup list
 - [ ] GA4 data stream still named "Rapid Response" (Admin → Data streams)
 - [ ] Live URL `rapid-response-site.replit.app` (Replit deployment rename; then update README + `reference/module-2-gtm-ga4.md`)

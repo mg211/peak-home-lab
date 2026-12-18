@@ -104,8 +104,7 @@ The biggest blind spot today is stages 4–5. Until lead status exists, the busi
 | Device | Mobile visitors call; desktop visitors fill forms | ⏳ GA4 (Module 2) |
 | City / ZIP | Where to spend locally | ⏳ Future form field |
 
-**UTM naming rules** (lowercase, underscores, no spaces):
-`utm_source` = platform (`google`, `facebook`, `nextdoor`) · `utm_medium` = channel type (`cpc`, `paid_social`, `email`, `referral`) · `utm_campaign` = `{service}_{geo}_{offer}`, e.g. `ac_repair_atl_summer`.
+**UTM naming rules:** see [conventions/utm-convention.md](../conventions/utm-convention.md).
 
 ---
 

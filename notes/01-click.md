@@ -37,6 +37,27 @@ Wrote [`conventions/utm-convention.md`](../conventions/utm-convention.md) and [`
 **What clicked:** 
 **What confused me:** 
 
+## Session 3 — Clean traffic (Dec 18, 2026)
+
+**Part A: leads table** ([screenshot](../evidence/stage-1/session-3-leads-table-utms.jpg))
+
+| Link | Predicted channel | GA4 channel | Lead row has UTMs? |
+|---|---|---|---|
+| google / ppc / ac-install | Paid Search | *(check Dec 19)* | ✅ lead 47 |
+| fb / paid-social / 2027-01-water-heater-replacement | Paid Social | *(check Dec 19)* | no form test |
+| ig / paid-social / 2027-03-maintenance-plan-spring-signup | Paid Social | *(check Dec 19)* | no form test |
+| google / gmb / gbp-website-button | Organic Search | *(check Dec 19)* | no form test |
+| customer-list / email / 2026-12-maintenance-plan-renewal | Email | *(check Dec 19)* | ✅ lead 48 |
+| customer-list / sms / 2027-02-electrical-panel-upgrade | SMS | *(check Dec 19)* | no form test |
+
+**Findings from the leads table**
+1. Both test leads saved `utm_source`, `utm_medium`, `utm_campaign` and the full landing page. The site carries UTMs from the first page to the saved lead.
+2. **Service values don't match the campaign service lines.** Lead 47 came from `ac-install` but the form says `both`; lead 48 came from `maintenance-plan-renewal` but the form says `electrical`. The form only offers hvac / electrical / both / emergency / heating, so form service can't be joined to the six service lines. (Stage 4 question.)
+3. **Older leads use the old convention** (`cpc`, underscores like `hvac_atl_tuneup`, `atl_ac_repair`). Real accounts look like this too: Stage 4 cleanup will have to map old values to the new ones.
+4. **My test leads have `is_test = false`.** The measurement plan excludes `is_test` leads from reports, so these tests would count as real leads. Need a way to flag tests.
+
+**Part B: GA4 channels** — check Traffic acquisition on Dec 19 (Session source / medium + Session default channel group).
+
 ## Rapid Response cleanup list
 - [ ] GA4 data stream still named "Rapid Response" (Admin → Data streams)
 - [ ] Live URL `rapid-response-site.replit.app` (Replit deployment rename; then update README + `reference/module-2-gtm-ga4.md`)
